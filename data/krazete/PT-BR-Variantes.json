@@ -3263,6 +3263,21 @@
         "SA1": "Qualquer aliado ganha ACELERAÇÃO permanente depois de enfrentar um oponente com o mesmo ELEMENTO por 10/7/5 segundos.",
         "SA2": "Qualquer aliado inflige LENTIDÃO permanente depois de enfrentar um oponente do mesmo TIPO DE PERSONAGEM por 10/7/5 segundos."
     },
+    "ripcord": {
+        "name": "Ripcord\r",
+        "rarity": "diamond",
+        "element": "fire",
+        "character": "<:sp_pw:698904045389348914> Painwheel",
+        "image": "https://raw.githubusercontent.com/Krazete/sgm/main/image/stanley/pw/rCord.png",
+        "stats": {
+            "atk": "758",
+            "hp": "2778",
+            "fs": "855"
+        },
+        "ability": "Fúria híbrida\r",
+        "SA1": "A cada 7 GOLPES DE COMBO, ambos os lutadores sofrem SANGRAMENTO por 7/10/12 segundos. Enquanto qualquer um dos lutadores tiver pelo menos 3 acúmulos de SANGRAMENTO, usar CARGA DE ÓDIO faz Painwheel entrar em estado de IRA por 15 segundos, removendo todos os seus EFEITOS NEGATIVOS e recuperando 15% da VIDA MÁXIMA por acúmulo de SANGRAMENTO removido.\r",
+        "SA2": "Enquanto estiver em estado de IRA, todos os SANGRAMENTOS causam dano adicional equivalente a 0.5% da VIDA MÁXIMA. Todos os EFEITOS NEGATIVOS aplicados a Painwheel são impedidos, concedendo a ela INBLOQUEÁVEL e ACELERAÇÃO por 5/7/10 segundos cada, sempre que isso acontece. Derrotar um oponente durante a IRA reinicia sua duração, e o oponente derrotado não pode ser revivido.\r"
+    },
     "resonantevil": {
         "name": "Resonant Evil",
         "rarity": "silver",
@@ -4507,6 +4522,21 @@
         "ability": "SÓ PENDURADA AQUI",
         "SA1": "Depois que Painwheel fica no ar por 1 segundo, ganha OLHO-MORTO e aplica QUEBRA DE GUARDA, ambos por 10/11/12 segundos.\r",
         "SA2": "10/12/15% de chance ao GOLPEAR de remover 1 EF. POS. do oponente e ganhar ESQUIVA por 10 seg. enquanto perto de um oponente sofrendo de QUEBRA DE GUARDA."
+    },
+    "warcrimes": {
+        "name": "Crimes de Guerra\r",
+        "rarity": "gold",
+        "element": "fire",
+        "character": "<:sp_ma:1247164362528133210> Marie",
+        "image": "https://raw.githubusercontent.com/Krazete/sgm/main/image/stanley/ma/wCrimes.png",
+        "stats": {
+            "atk": "256",
+            "hp": "1985",
+            "fs": "411"
+        },
+        "ability": "Espólios de guerra\r",
+        "SA1": "A PROVOCAÇÃO de Marie concede 1 acúmulo de ARROGÂNCIA. Enquanto MANTÉM sua PROVOCAÇÃO pressionada, ganha INABALÁVEL e 50% de redução de dano. Além disso, a cada segundo, ganha 1 acúmulo de ARROGÂNCIA e aplica um EFEITO NEGATIVO aleatório por 7/10/15 segundos. INVOCAÇÕES DE ESQUELETOS causam 15% de dano adicional por acúmulo de ARROGÂNCIA.\r",
+        "SA2": "GOLPES DE INVOCAÇÃO DE ESQUELETOS recuperam 25/35/50% do dano causado como VIDA ao atingir 3 acúmulos de ARROGÂNCIA, reiniciam a duração dos EFEITOS NEGATIVOS do oponente ao atingir 5 acúmulos e se tornam INDEFENSÁVEIS ao atingir 10 acúmulos.\r"
     },
     "windstalker": {
         "name": "Stalker De Vento",

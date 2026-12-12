@@ -3263,6 +3263,21 @@
         "SA1": "Any teammate gains permanent HASTE after facing an opponent with the same ELEMENT for 10/7/5 seconds.",
         "SA2": "Any teammate inflicts permanent SLOW after facing an opponent of the same CHARACTER TYPE for 10/7/5 seconds."
     },
+    "ripcord": {
+        "name": "Ripcord",
+        "rarity": "diamond",
+        "element": "fire",
+        "character": "<:sp_pw:698904045389348914> Painwheel",
+        "image": "https://raw.githubusercontent.com/Krazete/sgm/main/image/stanley/pw/rCord.png",
+        "stats": {
+            "atk": "758",
+            "hp": "2778",
+            "fs": "855"
+        },
+        "ability": "Hybrid Rage",
+        "SA1": "Every 7 COMBO HITS, both Fighters suffer BLEED for 7/10/12 seconds. While either Fighter has at least 3 stacks of BLEED, using HATRED INSTALL puts Painwheel into RAGE for 15 seconds, removing all DEBUFFS from her and gaining 15% MAX HEALTH per BLEED removed.",
+        "SA2": "While in RAGE, all BLEEDS deal an additional 0.5% MAX HEALTH of damage, and all DEBUFFS on Painwheel are prevented to gain UNBLOCKABLE and HASTE for 5/7/10 seconds each. Opponents defeated while in RAGE refresh its timer and cannot be revived."
+    },
     "resonantevil": {
         "name": "Resonant Evil",
         "rarity": "silver",
@@ -4507,6 +4522,21 @@
         "ability": "JUST HANGING OUT",
         "SA1": "After Painwheel has been in the air for 1 second, gain DEADEYE and inflict GUARD BREAK for 10/11/12 seconds each.",
         "SA2": "10/12/15% chance on HIT to remove 1 opponent BUFF and gain EVASION for 10 seconds while near an opponent suffering from GUARD BREAK."
+    },
+    "warcrimes": {
+        "name": "War Crimes",
+        "rarity": "gold",
+        "element": "fire",
+        "character": "<:sp_ma:1247164362528133210> Marie",
+        "image": "https://raw.githubusercontent.com/Krazete/sgm/main/image/stanley/ma/wCrimes.png",
+        "stats": {
+            "atk": "256",
+            "hp": "1985",
+            "fs": "411"
+        },
+        "ability": "Spoils of War",
+        "SA1": "Marie's TAUNT grants an ARROGANCE stack. While HOLDING her TAUNT, gain UNFLINCHING, 50% damage reduction, an ARROGANCE stack and inflict a random DEBUFF for 7/10/15 seconds every second. SKELETAL SUMMONS deal 15% bonus damage per ARROGANCE stack.",
+        "SA2": "SKELETAL SUMMON HITS regain 25/35/50% of the damage inflicted as HEALTH when reaching 3 ARROGANCE stacks, reset the timer of the opponent's DEBUFFS when reaching 5 stacks, and become UNBLOCKABLE when reaching 10 stacks."
     },
     "windstalker": {
         "name": "Wind Stalker",
