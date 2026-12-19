@@ -42,7 +42,6 @@ export function createFooter() {
 
   <section class="footer-section">
     <h4>${t('footer.feedbackTitle')}</h4>
-    <p>${t('about.supportDesc')} <a href="https://livepix.gg/lifizin" target="_blank" rel="noopener noreferrer">LivePix</a></p>
     <p>${t('footer.reportBug')} <a href="https://discord.gg/whZJz92RTt" target="_blank" rel="noopener noreferrer">${t('footer.serverName')}</a>.</p>
   </section>
 </div>

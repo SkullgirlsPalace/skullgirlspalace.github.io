@@ -101,7 +101,6 @@ export function createAboutDrawer() {
         <p>${t('about.disclaimerText2')}</p>
       </div>
       <div class="about-support">
-        <p>${t('about.supportDesc')} <a href="https://livepix.gg/lifizin" target="_blank" rel="noopener noreferrer">LivePix</a></p>
         <p>${t('about.reportBug')} <a href="https://discord.gg/whZJz92RTt" target="_blank" rel="noopener noreferrer">${t('about.serverName')}</a>.</p>
       </div>
     </div>
